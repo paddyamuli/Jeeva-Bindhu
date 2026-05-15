@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "631004641266",
+    "project_id": "jeevabindu-7c760",
+    "storage_bucket": "jeevabindu-7c760.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:631004641266:android:bff28d8abd79db76e79d6b",
+        "android_client_info": {
+          "package_name": "com.pradeep.jeevabindu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDfsVOV9xfx25zTWVMNK7A5nVAh8fX7VA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
